@@ -1,0 +1,26 @@
+{
+  "id": "/assets/",
+  "name": "Quick Home Service",
+  "short_name": "Quick Home",
+  "description": "Quick Home Service makes it easy to book trusted home services, order groceries and electronics, and get doorstep delivery in nearby areas.",
+  "start_url": "/assets/index.html",
+  "scope": "/assets/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#023269",
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
